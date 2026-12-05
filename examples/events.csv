@@ -1,0 +1,365 @@
+ticket_id,at,type,value,author,role,public,auto
+TRAP-DST-SPRING,2026-03-08T08:30:00Z,reply,,Robin Sample,agent,true,false
+TRAP-DST-SPRING,2026-03-10T03:15:00Z,status,solved,Robin Sample,agent,true,false
+TRAP-DST-FALL,2026-11-01T06:20:00Z,reply,,Robin Sample,agent,true,false
+TRAP-DST-FALL,2026-11-02T09:00:00Z,status,solved,Robin Sample,agent,true,false
+TRAP-DST-EMEA,2026-03-29T02:10:00Z,reply,,Jordan Placeholder,agent,true,false
+TRAP-DST-EMEA,2026-03-30T10:00:00Z,status,solved,Jordan Placeholder,agent,true,false
+TRAP-HOLIDAY-OBSERVED,2026-10-13T13:30:00Z,reply,,Avery Testcase,agent,true,false
+TRAP-HOLIDAY-OBSERVED,2026-10-14T15:00:00Z,status,solved,Avery Testcase,agent,true,false
+TRAP-PAUSE-WEEKEND,2026-05-14T15:00:00Z,reply,,Casey Fixture,agent,true,false
+TRAP-PAUSE-WEEKEND,2026-05-15T19:00:00Z,status,pending_customer,Casey Fixture,agent,true,false
+TRAP-PAUSE-WEEKEND,2026-05-18T14:00:00Z,reply,,requester@example.com,customer,true,false
+TRAP-PAUSE-WEEKEND,2026-05-18T14:00:00Z,status,open,Casey Fixture,agent,true,false
+TRAP-PAUSE-WEEKEND,2026-05-18T15:30:00Z,reply,,Casey Fixture,agent,true,false
+TRAP-PAUSE-WEEKEND,2026-05-19T18:00:00Z,status,solved,Casey Fixture,agent,true,false
+TRAP-PRIORITY-BUMP,2026-04-06T17:30:00Z,priority,P1,Morgan Mockwell,agent,true,false
+TRAP-PRIORITY-BUMP,2026-04-06T18:20:00Z,reply,,Morgan Mockwell,agent,true,false
+TRAP-PRIORITY-BUMP,2026-04-06T23:00:00Z,status,solved,Morgan Mockwell,agent,true,false
+TRAP-REOPEN,2026-08-03T13:40:00Z,reply,,Quinn Dummyfield,agent,true,false
+TRAP-REOPEN,2026-08-03T19:00:00Z,status,solved,Quinn Dummyfield,agent,true,false
+TRAP-REOPEN,2026-08-05T14:00:00Z,reply,,requester@example.com,customer,true,false
+TRAP-REOPEN,2026-08-05T14:00:00Z,status,open,Quinn Dummyfield,agent,true,false
+TRAP-REOPEN,2026-08-05T17:00:00Z,reply,,Quinn Dummyfield,agent,true,false
+TRAP-REOPEN,2026-08-06T20:30:00Z,status,solved,Quinn Dummyfield,agent,true,false
+TRAP-INTERNAL-NOTE,2026-02-10T14:01:00Z,reply,,autoresponder,agent,true,true
+TRAP-INTERNAL-NOTE,2026-02-10T14:05:00Z,note,,Avery Testcase,agent,false,false
+TRAP-INTERNAL-NOTE,2026-02-10T15:15:00Z,reply,,Avery Testcase,agent,true,false
+TRAP-INTERNAL-NOTE,2026-02-10T21:00:00Z,status,solved,Avery Testcase,agent,true,false
+TRAP-CLOSURE,2026-06-15T12:45:00Z,reply,,Jordan Placeholder,agent,true,false
+TRAP-CLOSURE,2026-06-15T16:00:00Z,status,solved,Jordan Placeholder,agent,true,false
+TRAP-OVERNIGHT,2026-09-16T05:05:00Z,reply,,Robin Sample,agent,true,false
+TRAP-OVERNIGHT,2026-09-16T09:50:00Z,status,solved,Robin Sample,agent,true,false
+TRAP-SAME-MINUTE,2026-07-14T13:20:00Z,reply,,Casey Fixture,agent,true,false
+TRAP-SAME-MINUTE,2026-07-14T14:00:00Z,status,pending_customer,Casey Fixture,agent,true,false
+TRAP-SAME-MINUTE,2026-07-14T14:00:00Z,reply,,requester@example.com,customer,true,false
+TRAP-SAME-MINUTE,2026-07-14T14:00:00Z,status,open,Casey Fixture,agent,true,false
+TRAP-SAME-MINUTE,2026-07-15T14:00:00Z,status,solved,Casey Fixture,agent,true,false
+T-0001,2026-02-23T10:39:00Z,reply,,Avery Testcase,agent,true,false
+T-0001,2026-02-24T13:35:00Z,status,solved,Avery Testcase,agent,true,false
+T-0002,2026-10-10T00:55:00Z,reply,,autoresponder,agent,true,true
+T-0002,2026-10-10T01:30:00Z,priority,P3,Jordan Placeholder,agent,true,false
+T-0002,2026-10-10T04:09:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0003,2026-09-26T19:00:00Z,reply,,Casey Fixture,agent,true,false
+T-0003,2026-09-28T09:09:00Z,reply,,requester@example.com,customer,true,false
+T-0003,2026-09-29T07:09:00Z,reply,,Casey Fixture,agent,true,false
+T-0003,2026-09-30T03:43:00Z,status,solved,Casey Fixture,agent,true,false
+T-0004,2026-05-07T01:39:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0004,2026-05-07T02:07:00Z,status,pending_customer,Morgan Mockwell,agent,true,false
+T-0004,2026-05-08T11:24:00Z,reply,,requester@example.com,customer,true,false
+T-0004,2026-05-08T11:24:00Z,status,open,Morgan Mockwell,agent,true,false
+T-0004,2026-05-08T19:46:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0004,2026-05-09T23:31:00Z,reply,,requester@example.com,customer,true,false
+T-0004,2026-05-10T13:44:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0004,2026-05-11T15:07:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0005,2026-09-18T14:42:00Z,reply,,Avery Testcase,agent,true,false
+T-0005,2026-09-19T12:05:00Z,status,solved,Avery Testcase,agent,true,false
+T-0006,2026-08-17T08:18:00Z,reply,,autoresponder,agent,true,true
+T-0006,2026-08-17T08:45:00Z,reply,,Robin Sample,agent,true,false
+T-0006,2026-08-17T09:13:00Z,status,on_hold,Robin Sample,agent,true,false
+T-0006,2026-08-18T09:50:00Z,reply,,requester@example.com,customer,true,false
+T-0006,2026-08-18T09:50:00Z,status,open,Robin Sample,agent,true,false
+T-0006,2026-08-19T01:35:00Z,reply,,Robin Sample,agent,true,false
+T-0006,2026-08-20T22:45:00Z,reply,,requester@example.com,customer,true,false
+T-0006,2026-08-21T17:32:00Z,reply,,Robin Sample,agent,true,false
+T-0006,2026-08-21T18:15:00Z,status,solved,Robin Sample,agent,true,false
+T-0007,2026-12-12T01:35:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0007,2026-12-13T06:02:00Z,reply,,requester@example.com,customer,true,false
+T-0007,2026-12-13T17:55:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0007,2026-12-15T07:07:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0008,2026-08-16T11:54:00Z,note,,Robin Sample,agent,false,false
+T-0008,2026-08-16T12:09:00Z,reply,,Robin Sample,agent,true,false
+T-0008,2026-08-16T13:37:00Z,status,solved,Robin Sample,agent,true,false
+T-0009,2026-10-07T01:50:00Z,reply,,autoresponder,system,true,true
+T-0009,2026-10-07T02:11:00Z,note,,Avery Testcase,agent,false,false
+T-0009,2026-10-08T06:26:00Z,reply,,Avery Testcase,agent,true,false
+T-0009,2026-10-08T06:37:00Z,status,pending_customer,Avery Testcase,agent,true,false
+T-0009,2026-10-09T15:27:00Z,reply,,requester@example.com,customer,true,false
+T-0009,2026-10-09T15:27:00Z,status,open,Avery Testcase,agent,true,false
+T-0009,2026-10-09T19:25:00Z,reply,,Avery Testcase,agent,true,false
+T-0009,2026-10-10T22:08:00Z,status,solved,Avery Testcase,agent,true,false
+T-0010,2026-10-22T09:20:00Z,reply,,autoresponder,system,true,true
+T-0010,2026-10-22T09:47:00Z,priority,P3,Quinn Dummyfield,agent,true,false
+T-0010,2026-10-23T06:15:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0010,2026-10-25T04:42:00Z,reply,,requester@example.com,customer,true,false
+T-0010,2026-10-25T19:20:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0010,2026-10-26T10:43:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0011,2026-08-23T03:47:00Z,reply,,autoresponder,system,true,true
+T-0011,2026-08-23T04:02:00Z,reply,,Robin Sample,agent,true,false
+T-0011,2026-08-23T09:35:00Z,status,solved,Robin Sample,agent,true,false
+T-0012,2026-04-24T08:45:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0012,2026-04-25T19:49:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0012,2026-04-26T09:59:00Z,reply,,requester@example.com,customer,true,false
+T-0012,2026-04-26T09:59:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0012,2026-04-26T16:04:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0012,2026-04-28T07:42:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0013,2026-09-07T23:55:00Z,note,,Casey Fixture,agent,false,false
+T-0013,2026-09-08T09:26:00Z,priority,P2,Casey Fixture,agent,true,false
+T-0013,2026-09-07T23:03:00Z,reply,,Casey Fixture,agent,true,false
+T-0013,2026-09-09T13:50:00Z,status,solved,Casey Fixture,agent,true,false
+T-0014,2026-12-12T03:55:00Z,reply,,autoresponder,system,true,true
+T-0014,2026-12-12T04:40:00Z,assign,Avery Testcase,Casey Fixture,agent,true,false
+T-0014,2026-12-12T04:07:00Z,reply,,Casey Fixture,agent,true,false
+T-0015,2026-03-24T15:08:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0015,2026-03-24T15:26:00Z,status,pending_customer,Morgan Mockwell,agent,true,false
+T-0015,2026-03-25T13:49:00Z,reply,,requester@example.com,customer,true,false
+T-0015,2026-03-25T13:49:00Z,status,open,Morgan Mockwell,agent,true,false
+T-0015,2026-03-25T15:14:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0015,2026-03-26T17:31:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0016,2026-10-19T10:59:00Z,reply,,Avery Testcase,agent,true,false
+T-0016,2026-10-21T01:40:00Z,reply,,requester@example.com,customer,true,false
+T-0016,2026-10-21T19:59:00Z,reply,,Avery Testcase,agent,true,false
+T-0017,2026-06-21T04:03:00Z,reply,,autoresponder,agent,true,true
+T-0017,2026-06-21T04:18:00Z,note,,Avery Testcase,agent,false,false
+T-0017,2026-06-21T04:20:00Z,reply,,Avery Testcase,agent,true,false
+T-0017,2026-06-21T04:24:00Z,status,pending_customer,Avery Testcase,agent,true,false
+T-0017,2026-06-21T16:19:00Z,reply,,requester@example.com,customer,true,false
+T-0017,2026-06-21T16:19:00Z,status,open,Avery Testcase,agent,true,false
+T-0017,2026-06-22T15:38:00Z,reply,,Avery Testcase,agent,true,false
+T-0017,2026-06-22T16:02:00Z,status,pending_customer,Avery Testcase,agent,true,false
+T-0017,2026-06-23T22:14:00Z,reply,,requester@example.com,customer,true,false
+T-0017,2026-06-23T22:14:00Z,status,open,Avery Testcase,agent,true,false
+T-0017,2026-06-24T11:13:00Z,reply,,Avery Testcase,agent,true,false
+T-0017,2026-06-26T00:36:00Z,status,solved,Avery Testcase,agent,true,false
+T-0018,2026-04-22T13:16:00Z,note,,Jordan Placeholder,agent,false,false
+T-0018,2026-04-23T21:04:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0018,2026-04-23T21:17:00Z,status,pending_customer,Jordan Placeholder,agent,true,false
+T-0018,2026-04-24T02:09:00Z,reply,,requester@example.com,customer,true,false
+T-0018,2026-04-24T02:09:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0018,2026-04-24T13:03:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0019,2026-06-20T11:57:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0019,2026-06-21T05:06:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0020,2026-10-31T01:27:00Z,reply,,Casey Fixture,agent,true,false
+T-0020,2026-11-01T17:18:00Z,status,solved,Casey Fixture,agent,true,false
+T-0021,2026-12-13T04:58:00Z,reply,,autoresponder,agent,true,true
+T-0021,2026-12-13T05:30:00Z,note,,Morgan Mockwell,agent,false,false
+T-0021,2026-12-13T05:46:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0021,2026-12-13T06:46:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0022,2026-10-20T23:04:00Z,reply,,Robin Sample,agent,true,false
+T-0023,2026-10-31T15:16:00Z,note,,Quinn Dummyfield,agent,false,false
+T-0023,2026-11-01T03:17:00Z,priority,P1,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-01T04:16:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-03T03:30:00Z,reply,,requester@example.com,customer,true,false
+T-0023,2026-11-03T10:35:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-03T10:49:00Z,status,on_hold,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-03T22:05:00Z,reply,,requester@example.com,customer,true,false
+T-0023,2026-11-03T22:05:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-03T23:49:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0023,2026-11-04T17:01:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0024,2026-01-28T23:54:00Z,reply,,Casey Fixture,agent,true,false
+T-0024,2026-01-29T00:20:00Z,status,on_hold,Casey Fixture,agent,true,false
+T-0024,2026-01-31T16:30:00Z,reply,,requester@example.com,customer,true,false
+T-0024,2026-01-31T16:30:00Z,status,open,Casey Fixture,agent,true,false
+T-0024,2026-02-01T06:48:00Z,reply,,Casey Fixture,agent,true,false
+T-0025,2026-01-12T09:15:00Z,reply,,autoresponder,system,true,true
+T-0025,2026-01-12T09:48:00Z,reply,,Robin Sample,agent,true,false
+T-0025,2026-01-13T07:47:00Z,status,solved,Robin Sample,agent,true,false
+T-0026,2026-08-29T17:39:00Z,reply,,autoresponder,system,true,true
+T-0026,2026-08-29T20:21:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0026,2026-08-31T17:07:00Z,reply,,requester@example.com,customer,true,false
+T-0026,2026-09-01T02:35:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0026,2026-09-01T17:43:00Z,reply,,requester@example.com,customer,true,false
+T-0026,2026-09-01T19:26:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0027,2026-10-10T09:33:00Z,note,,Robin Sample,agent,false,false
+T-0027,2026-10-10T09:55:00Z,reply,,Robin Sample,agent,true,false
+T-0027,2026-10-10T18:29:00Z,reply,,requester@example.com,customer,true,false
+T-0027,2026-10-11T15:15:00Z,reply,,Robin Sample,agent,true,false
+T-0028,2026-12-13T20:45:00Z,reply,,Robin Sample,agent,true,false
+T-0028,2026-12-14T08:10:00Z,reply,,requester@example.com,customer,true,false
+T-0028,2026-12-15T02:49:00Z,reply,,Robin Sample,agent,true,false
+T-0028,2026-12-15T05:55:00Z,status,solved,Robin Sample,agent,true,false
+T-0029,2026-02-07T09:57:00Z,reply,,autoresponder,agent,true,true
+T-0029,2026-02-08T01:31:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0029,2026-02-08T18:08:00Z,reply,,requester@example.com,customer,true,false
+T-0029,2026-02-09T23:15:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0029,2026-02-11T05:08:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0030,2026-12-02T20:27:00Z,reply,,autoresponder,system,true,true
+T-0030,2026-12-02T23:57:00Z,reply,,Casey Fixture,agent,true,false
+T-0030,2026-12-03T00:04:00Z,status,on_hold,Casey Fixture,agent,true,false
+T-0030,2026-12-04T06:31:00Z,reply,,requester@example.com,customer,true,false
+T-0030,2026-12-04T06:31:00Z,status,open,Casey Fixture,agent,true,false
+T-0030,2026-12-05T02:21:00Z,reply,,Casey Fixture,agent,true,false
+T-0030,2026-12-05T02:42:00Z,status,on_hold,Casey Fixture,agent,true,false
+T-0030,2026-12-05T19:44:00Z,reply,,requester@example.com,customer,true,false
+T-0030,2026-12-05T19:44:00Z,status,open,Casey Fixture,agent,true,false
+T-0030,2026-12-07T00:19:00Z,reply,,Casey Fixture,agent,true,false
+T-0030,2026-12-07T12:27:00Z,status,solved,Casey Fixture,agent,true,false
+T-0031,2026-07-22T01:27:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0031,2026-07-22T15:52:00Z,reply,,requester@example.com,customer,true,false
+T-0031,2026-07-23T11:25:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0031,2026-07-24T01:43:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0032,2026-02-13T21:03:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0032,2026-02-13T21:29:00Z,status,pending_customer,Morgan Mockwell,agent,true,false
+T-0032,2026-02-15T03:49:00Z,reply,,requester@example.com,customer,true,false
+T-0032,2026-02-15T03:49:00Z,status,open,Morgan Mockwell,agent,true,false
+T-0032,2026-02-15T21:04:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0032,2026-02-17T09:18:00Z,reply,,requester@example.com,customer,true,false
+T-0032,2026-02-17T20:25:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0032,2026-02-19T02:56:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0033,2026-05-13T00:32:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0033,2026-05-15T02:25:00Z,reply,,requester@example.com,customer,true,false
+T-0033,2026-05-15T19:56:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0033,2026-05-15T20:26:00Z,status,pending_customer,Quinn Dummyfield,agent,true,false
+T-0033,2026-05-17T13:57:00Z,reply,,requester@example.com,customer,true,false
+T-0033,2026-05-17T13:57:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0033,2026-05-18T18:31:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0033,2026-05-19T15:41:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0034,2026-06-18T14:46:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0034,2026-06-19T08:00:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0035,2026-12-12T23:43:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-13T00:13:00Z,status,pending_customer,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-15T07:12:00Z,reply,,requester@example.com,customer,true,false
+T-0035,2026-12-15T07:12:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-16T07:27:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-16T07:49:00Z,status,on_hold,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-17T05:02:00Z,reply,,requester@example.com,customer,true,false
+T-0035,2026-12-17T05:02:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-17T10:18:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0035,2026-12-18T04:20:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0036,2026-06-24T22:20:00Z,assign,Quinn Dummyfield,Avery Testcase,agent,true,false
+T-0036,2026-06-24T14:23:00Z,reply,,Avery Testcase,agent,true,false
+T-0036,2026-06-25T09:32:00Z,status,solved,Avery Testcase,agent,true,false
+T-0037,2026-03-22T13:19:00Z,reply,,autoresponder,system,true,true
+T-0037,2026-03-22T18:27:00Z,assign,Quinn Dummyfield,Jordan Placeholder,agent,true,false
+T-0037,2026-03-24T13:16:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0037,2026-03-24T13:40:00Z,status,pending_customer,Jordan Placeholder,agent,true,false
+T-0037,2026-03-25T16:57:00Z,reply,,requester@example.com,customer,true,false
+T-0037,2026-03-25T16:57:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0037,2026-03-26T12:11:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0037,2026-03-27T21:31:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0038,2026-11-17T16:28:00Z,priority,P4,Jordan Placeholder,agent,true,false
+T-0038,2026-11-17T05:03:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0038,2026-11-17T18:20:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0038,2026-11-19T20:49:00Z,reply,,requester@example.com,customer,true,false
+T-0038,2026-11-19T20:49:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0038,2026-11-19T23:48:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0039,2026-08-06T00:44:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-06T00:57:00Z,status,pending_customer,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-06T09:21:00Z,reply,,requester@example.com,customer,true,false
+T-0039,2026-08-06T09:21:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-07T09:56:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-08T07:07:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-08T23:09:00Z,reply,,requester@example.com,customer,true,false
+T-0039,2026-08-08T23:09:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-09T06:05:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0039,2026-08-09T13:24:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0040,2026-03-14T11:57:00Z,reply,,autoresponder,agent,true,true
+T-0040,2026-03-14T21:28:00Z,reply,,Avery Testcase,agent,true,false
+T-0040,2026-03-15T16:22:00Z,reply,,requester@example.com,customer,true,false
+T-0040,2026-03-15T20:28:00Z,reply,,Avery Testcase,agent,true,false
+T-0040,2026-03-16T08:35:00Z,status,solved,Avery Testcase,agent,true,false
+T-0040,2026-03-17T12:22:00Z,reply,,requester@example.com,customer,true,false
+T-0040,2026-03-17T12:22:00Z,status,open,Avery Testcase,agent,true,false
+T-0040,2026-03-17T16:30:00Z,reply,,Avery Testcase,agent,true,false
+T-0040,2026-03-18T18:47:00Z,status,solved,Avery Testcase,agent,true,false
+T-0041,2026-10-05T19:32:00Z,note,,Jordan Placeholder,agent,false,false
+T-0041,2026-10-05T19:05:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0041,2026-10-05T19:46:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0042,2026-12-12T10:39:00Z,reply,,Robin Sample,agent,true,false
+T-0042,2026-12-14T00:01:00Z,status,solved,Robin Sample,agent,true,false
+T-0042,2026-12-15T02:25:00Z,reply,,requester@example.com,customer,true,false
+T-0042,2026-12-15T02:25:00Z,status,open,Robin Sample,agent,true,false
+T-0042,2026-12-15T06:55:00Z,reply,,Robin Sample,agent,true,false
+T-0042,2026-12-16T15:00:00Z,status,solved,Robin Sample,agent,true,false
+T-0043,2026-08-30T23:13:00Z,note,,Avery Testcase,agent,false,false
+T-0043,2026-08-30T22:40:00Z,reply,,Avery Testcase,agent,true,false
+T-0043,2026-08-31T17:53:00Z,reply,,requester@example.com,customer,true,false
+T-0043,2026-09-01T17:24:00Z,reply,,Avery Testcase,agent,true,false
+T-0043,2026-09-02T06:50:00Z,status,solved,Avery Testcase,agent,true,false
+T-0044,2026-05-27T09:17:00Z,reply,,autoresponder,agent,true,true
+T-0044,2026-05-27T12:10:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0044,2026-05-27T16:29:00Z,reply,,requester@example.com,customer,true,false
+T-0044,2026-05-28T04:37:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0044,2026-05-29T17:31:00Z,reply,,requester@example.com,customer,true,false
+T-0044,2026-05-30T00:24:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0044,2026-05-31T13:21:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0045,2026-09-03T16:14:00Z,note,,Morgan Mockwell,agent,false,false
+T-0045,2026-09-03T19:58:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0045,2026-09-04T02:31:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0046,2026-07-11T12:09:00Z,priority,P4,Jordan Placeholder,agent,true,false
+T-0046,2026-07-11T05:41:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0046,2026-07-11T05:50:00Z,status,pending_customer,Jordan Placeholder,agent,true,false
+T-0046,2026-07-11T12:11:00Z,reply,,requester@example.com,customer,true,false
+T-0046,2026-07-11T12:11:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0046,2026-07-11T22:34:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0046,2026-07-11T22:47:00Z,status,pending_customer,Jordan Placeholder,agent,true,false
+T-0046,2026-07-14T01:17:00Z,reply,,requester@example.com,customer,true,false
+T-0046,2026-07-14T01:17:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0046,2026-07-14T10:16:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0046,2026-07-14T19:28:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0047,2026-05-24T06:45:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0047,2026-05-24T06:50:00Z,status,on_hold,Jordan Placeholder,agent,true,false
+T-0047,2026-05-26T14:56:00Z,reply,,requester@example.com,customer,true,false
+T-0047,2026-05-26T14:56:00Z,status,open,Jordan Placeholder,agent,true,false
+T-0047,2026-05-27T06:19:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0047,2026-05-28T20:37:00Z,reply,,requester@example.com,customer,true,false
+T-0047,2026-05-29T21:15:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0047,2026-05-31T09:05:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0048,2026-11-28T06:34:00Z,priority,P1,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-28T00:53:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-28T01:03:00Z,status,pending_customer,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-29T01:37:00Z,reply,,requester@example.com,customer,true,false
+T-0048,2026-11-29T01:37:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-29T11:00:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-29T11:24:00Z,status,on_hold,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-30T22:06:00Z,reply,,requester@example.com,customer,true,false
+T-0048,2026-11-30T22:06:00Z,status,open,Quinn Dummyfield,agent,true,false
+T-0048,2026-11-30T22:28:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0048,2026-12-01T08:57:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0049,2026-12-12T18:43:00Z,reply,,Casey Fixture,agent,true,false
+T-0049,2026-12-14T06:48:00Z,status,solved,Casey Fixture,agent,true,false
+T-0050,2026-11-12T02:30:00Z,reply,,autoresponder,system,true,true
+T-0050,2026-11-12T13:08:00Z,reply,,Quinn Dummyfield,agent,true,false
+T-0050,2026-11-13T06:32:00Z,status,solved,Quinn Dummyfield,agent,true,false
+T-0051,2026-07-30T02:54:00Z,reply,,Casey Fixture,agent,true,false
+T-0051,2026-07-31T18:13:00Z,status,solved,Casey Fixture,agent,true,false
+T-0052,2026-02-03T01:55:00Z,reply,,autoresponder,system,true,true
+T-0052,2026-02-03T02:43:00Z,note,,Robin Sample,agent,false,false
+T-0052,2026-02-03T03:10:00Z,reply,,Robin Sample,agent,true,false
+T-0052,2026-02-03T19:33:00Z,status,solved,Robin Sample,agent,true,false
+T-0053,2026-09-08T11:32:00Z,reply,,Robin Sample,agent,true,false
+T-0053,2026-09-09T22:48:00Z,reply,,requester@example.com,customer,true,false
+T-0053,2026-09-11T04:47:00Z,reply,,Robin Sample,agent,true,false
+T-0053,2026-09-11T05:00:00Z,status,on_hold,Robin Sample,agent,true,false
+T-0053,2026-09-13T17:45:00Z,reply,,requester@example.com,customer,true,false
+T-0053,2026-09-13T17:45:00Z,status,open,Robin Sample,agent,true,false
+T-0053,2026-09-14T11:14:00Z,reply,,Robin Sample,agent,true,false
+T-0053,2026-09-15T16:37:00Z,status,solved,Robin Sample,agent,true,false
+T-0053,2026-09-18T03:13:00Z,reply,,requester@example.com,customer,true,false
+T-0053,2026-09-18T03:13:00Z,status,open,Robin Sample,agent,true,false
+T-0053,2026-09-18T11:12:00Z,reply,,Robin Sample,agent,true,false
+T-0053,2026-09-19T08:08:00Z,status,solved,Robin Sample,agent,true,false
+T-0054,2026-09-17T22:44:00Z,reply,,Avery Testcase,agent,true,false
+T-0054,2026-09-17T22:58:00Z,status,on_hold,Avery Testcase,agent,true,false
+T-0054,2026-09-20T15:36:00Z,reply,,requester@example.com,customer,true,false
+T-0054,2026-09-20T15:36:00Z,status,open,Avery Testcase,agent,true,false
+T-0054,2026-09-21T19:37:00Z,reply,,Avery Testcase,agent,true,false
+T-0054,2026-09-23T07:08:00Z,reply,,requester@example.com,customer,true,false
+T-0054,2026-09-23T21:09:00Z,reply,,Avery Testcase,agent,true,false
+T-0054,2026-09-25T13:09:00Z,status,solved,Avery Testcase,agent,true,false
+T-0055,2026-04-25T11:30:00Z,note,,Robin Sample,agent,false,false
+T-0055,2026-04-25T17:31:00Z,priority,P4,Robin Sample,agent,true,false
+T-0055,2026-04-25T10:33:00Z,reply,,Robin Sample,agent,true,false
+T-0055,2026-04-25T11:03:00Z,status,on_hold,Robin Sample,agent,true,false
+T-0055,2026-04-28T00:40:00Z,reply,,requester@example.com,customer,true,false
+T-0055,2026-04-28T00:40:00Z,status,open,Robin Sample,agent,true,false
+T-0055,2026-04-29T02:23:00Z,reply,,Robin Sample,agent,true,false
+T-0055,2026-04-29T08:53:00Z,status,solved,Robin Sample,agent,true,false
+T-0056,2026-12-14T15:41:00Z,reply,,Jordan Placeholder,agent,true,false
+T-0056,2026-12-14T17:15:00Z,status,solved,Jordan Placeholder,agent,true,false
+T-0057,2026-10-29T00:34:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0057,2026-10-29T00:59:00Z,status,pending_customer,Morgan Mockwell,agent,true,false
+T-0057,2026-10-29T16:11:00Z,reply,,requester@example.com,customer,true,false
+T-0057,2026-10-29T16:11:00Z,status,open,Morgan Mockwell,agent,true,false
+T-0057,2026-10-30T16:41:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0057,2026-10-31T20:27:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0058,2026-02-07T18:28:00Z,reply,,autoresponder,system,true,true
+T-0058,2026-02-07T18:41:00Z,note,,Robin Sample,agent,false,false
+T-0058,2026-02-07T18:35:00Z,reply,,Robin Sample,agent,true,false
+T-0058,2026-02-07T22:13:00Z,reply,,requester@example.com,customer,true,false
+T-0058,2026-02-08T17:03:00Z,reply,,Robin Sample,agent,true,false
+T-0058,2026-02-09T22:11:00Z,status,solved,Robin Sample,agent,true,false
+T-0059,2026-08-30T18:13:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0059,2026-08-31T00:30:00Z,status,solved,Morgan Mockwell,agent,true,false
+T-0060,2026-02-20T03:39:00Z,reply,,Morgan Mockwell,agent,true,false
+T-0060,2026-02-20T21:34:00Z,status,solved,Morgan Mockwell,agent,true,false

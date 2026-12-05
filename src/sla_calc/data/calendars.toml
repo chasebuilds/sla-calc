@@ -1,0 +1,62 @@
+# Business calendars for sla-calc.  All names, teams and holidays are invented.
+#
+# hours:     weekly shifts per day, "HH:MM-HH:MM".  An end at or before the start
+#            means the shift crosses midnight ("22:00-06:00").  Several shifts per day
+#            make a split shift.
+# holidays:  names of [holiday_sets] or inline rules.  A holiday closes the whole local
+#            date, including the after-midnight tail of an overnight shift.
+# closures:  one-off local-time closures, or { date = ... } for a whole day.
+# always_open = true makes a 24x7 calendar (holidays and closures are ignored).
+
+[holiday_sets.company]
+rules = [
+  { name = "New Year", month = 1, day = 1, observed = "nearest_weekday" },
+  { name = "Midyear Day", month = 7, day = 4, observed = "nearest_weekday" },
+  { name = "Harvest Monday", month = 9, weekday = "mon", nth = 1 },
+  { name = "Founders Day", month = 10, day = 11, observed = "next_monday" },
+  { name = "Thanks Day", month = 11, weekday = "thu", nth = 4 },
+  { name = "Winter Break", month = 12, day = 25, observed = "nearest_weekday" },
+  { name = "Systems Migration", date = 2026-04-03 },
+]
+
+[calendars.standard]
+timezone = "America/New_York"
+holidays = ["company"]
+closures = [{ start = 2026-06-12T13:00:00, end = 2026-06-12T17:00:00 }]
+
+[calendars.standard.hours]
+mon = ["08:00-12:00", "13:00-17:00"]
+tue = ["08:00-12:00", "13:00-17:00"]
+wed = ["08:00-12:00", "13:00-17:00"]
+thu = ["08:00-12:00", "13:00-17:00"]
+fri = ["08:00-12:00", "13:00-17:00"]
+
+[calendars.night-ops]
+timezone = "America/New_York"
+holidays = ["company"]
+
+[calendars.night-ops.hours]
+mon = "22:00-06:00"
+tue = "22:00-06:00"
+wed = "22:00-06:00"
+thu = "22:00-06:00"
+fri = "22:00-06:00"
+sat = "22:00-06:00"
+sun = "22:00-06:00"
+
+[calendars.emea]
+timezone = "Europe/Berlin"
+holidays = [{ name = "Spring Day", month = 5, day = 1, observed = "none" }]
+
+[calendars.emea.hours]
+mon = "09:00-17:30"
+tue = "09:00-17:30"
+wed = "09:00-17:30"
+thu = "09:00-17:30"
+fri = "09:00-17:30"
+sat = "01:00-05:00"
+sun = "01:00-05:00"
+
+[calendars.always]
+timezone = "UTC"
+always_open = true

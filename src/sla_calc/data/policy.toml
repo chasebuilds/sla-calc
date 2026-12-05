@@ -1,0 +1,67 @@
+# SLA policy for sla-calc.  Targets are business minutes (or "90m" / "4h").
+#
+# retarget: what a priority change does to a running clock
+#   from_change   - the clock restarts at the change, measured against the new target
+#   from_creation - the new target applies to the time counted since the clock started
+# reopen: what happens to the resolution clock when a closed ticket reopens
+#   continue - closed time is skipped, counting resumes where it stopped
+#   restart  - the resolution clock starts again from zero at the reopen
+
+[policy]
+name = "Standard support"
+pause_statuses = ["pending_customer", "on_hold"]
+closed_statuses = ["solved", "closed"]
+pause_applies_to = ["resolution"]
+retarget = "from_change"
+reopen = "continue"
+at_risk = 0.75
+response_roles = ["agent"]
+count_auto_replies = false
+default_calendar = "standard"
+
+[policy.team_calendars]
+network = "night-ops"
+emea = "emea"
+
+[policy.priority_calendars]
+P1 = "always"
+
+[[targets]]
+priority = "P1"
+tier = "*"
+first_response = 30
+next_response = 60
+resolution = "4h"
+
+[[targets]]
+priority = "P2"
+tier = "*"
+first_response = 60
+next_response = 120
+resolution = "16h"
+
+[[targets]]
+priority = "P2"
+tier = "gold"
+first_response = 30
+next_response = 60
+resolution = "8h"
+
+[[targets]]
+priority = "P3"
+tier = "*"
+first_response = "4h"
+next_response = "8h"
+resolution = "40h"
+
+[[targets]]
+priority = "P3"
+tier = "gold"
+first_response = "2h"
+
+[[targets]]
+priority = "P4"
+tier = "*"
+first_response = "8h"
+next_response = "16h"
+resolution = "80h"

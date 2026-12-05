@@ -1,0 +1,24 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# outputs (the committed sample data lives in examples/)
+/out/
+/sample/
+/scratch*
+
+# notes and agent state
+notes/
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+.claude/

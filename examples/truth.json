@@ -1,0 +1,1728 @@
+{
+  "note": "Synthetic data. Ground truth from the minute-by-minute simulator, not from the interval engine.",
+  "seed": 1,
+  "now": "2026-12-14T15:00Z",
+  "policy": {
+    "retarget": "from_change",
+    "reopen": "continue"
+  },
+  "traps": {
+    "TRAP-DST-SPRING": "night-ops shift crosses the spring-forward hour (2026-03-08)",
+    "TRAP-DST-FALL": "night-ops shift crosses the fall-back hour twice (2026-11-01)",
+    "TRAP-DST-EMEA": "weekend window in Berlin crosses the spring-forward hour (2026-03-29)",
+    "TRAP-HOLIDAY-OBSERVED": "Founders Day falls on Sunday 2026-10-11 and is observed Monday 2026-10-12",
+    "TRAP-PAUSE-WEEKEND": "pending_customer pause runs from Friday to Monday",
+    "TRAP-PRIORITY-BUMP": "P3 bumped to P1 mid-ticket (moves to the 24x7 calendar)",
+    "TRAP-REOPEN": "solved, reopened by the customer, solved again",
+    "TRAP-INTERNAL-NOTE": "auto-reply and internal note before the real first reply",
+    "TRAP-CLOSURE": "one-off afternoon closure on 2026-06-12",
+    "TRAP-OVERNIGHT": "ticket opened mid-shift on an overnight calendar, answered after midnight",
+    "TRAP-SAME-MINUTE": "status change and reply in the same minute"
+  },
+  "tickets": {
+    "TRAP-DST-SPRING": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 270,
+        "target": 240,
+        "due_at": "2026-03-08T08:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 915,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-DST-FALL": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 170,
+        "target": 60,
+        "due_at": "2026-11-01T04:30Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 810,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-DST-EMEA": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 190,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 420,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-HOLIDAY-OBSERVED": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 150,
+        "target": 120,
+        "due_at": "2026-10-13T13:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 720,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-PAUSE-WEEKEND": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 60,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 90,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1380,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-PRIORITY-BUMP": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 50,
+        "target": 30,
+        "due_at": "2026-04-06T18:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 330,
+        "target": 240,
+        "due_at": "2026-04-06T21:30Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-REOPEN": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 40,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 120,
+        "due_at": "2026-08-05T16:00Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 1110,
+        "target": 960,
+        "due_at": "2026-08-06T18:00Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-INTERNAL-NOTE": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 75,
+        "target": 30,
+        "due_at": "2026-02-10T14:30Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 360,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-CLOSURE": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 75,
+        "target": 60,
+        "due_at": "2026-06-15T12:30Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 270,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-OVERNIGHT": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 115,
+        "target": 60,
+        "due_at": "2026-09-16T04:10Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 400,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "TRAP-SAME-MINUTE": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 20,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "2026-07-15T14:00Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 540,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0001": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 34,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 720,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0002": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 129,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 30780,
+        "target": 2400,
+        "due_at": "2026-10-15T10:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0003": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 25,
+        "target": 30,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 1320,
+        "due_at": "2026-09-28T10:09Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 4868,
+        "target": 240,
+        "due_at": "2026-09-26T22:35Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0004": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 22,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 246,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1235,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0005": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0006": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "2026-08-18T21:00Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1755,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0007": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 268,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "running",
+        "elapsed": 388,
+        "target": 4800,
+        "due_at": "",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0008": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0009": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 480,
+        "due_at": "2026-10-07T21:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 178,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 753,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0010": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 480,
+        "target": 240,
+        "due_at": "2026-10-22T16:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 960,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0011": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0012": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 960,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0013": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 590,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0014": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 13,
+        "target": 30,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 1386,
+        "target": 480,
+        "due_at": "2026-12-13T03:54Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0015": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 188,
+        "target": 60,
+        "due_at": "2026-03-24T13:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 85,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 848,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0016": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 419,
+        "due_at": "2026-10-21T14:00Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 18840,
+        "target": 960,
+        "due_at": "2026-10-20T21:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0017": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 218,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1200,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0018": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 480,
+        "target": 240,
+        "due_at": "2026-04-23T06:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 471,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 111411,
+        "target": 2400,
+        "due_at": "2026-04-28T02:09Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0019": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0020": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 23,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 416,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0021": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0022": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 17880,
+        "target": 2400,
+        "due_at": "2026-10-27T21:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0023": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 59,
+        "target": 30,
+        "due_at": "2026-11-01T03:47Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 425,
+        "due_at": "2026-11-03T04:30Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 4468,
+        "target": 240,
+        "due_at": "2026-11-01T07:17Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0024": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 105480,
+        "target": 2400,
+        "due_at": "2026-02-06T22:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0025": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 34,
+        "target": 30,
+        "due_at": "2026-01-12T09:44Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 1353,
+        "target": 240,
+        "due_at": "2026-01-12T13:14Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0026": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 46170,
+        "target": 4800,
+        "due_at": "2026-09-09T15:30Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0027": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 240,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 27990,
+        "target": 2400,
+        "due_at": "2026-10-16T09:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0028": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 30,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 120,
+        "due_at": "2026-12-14T14:00Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "running",
+        "elapsed": 120,
+        "target": 480,
+        "due_at": "",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0029": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 64,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1632,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0030": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 94,
+        "target": 120,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "2026-12-04T22:00Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 574,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0031": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 248,
+        "due_at": "2026-07-22T18:52Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 960,
+        "target": 960,
+        "due_at": "2026-07-23T21:00Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0032": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 7,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 385,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1473,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0033": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 416,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 2107,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0034": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 166,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0035": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "paused",
+        "elapsed": 0,
+        "target": 2400,
+        "due_at": "",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0036": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 47,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 384,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0037": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 556,
+        "target": 240,
+        "due_at": "2026-03-23T16:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 251,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1780,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0038": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 123,
+        "target": 120,
+        "due_at": "2026-11-17T05:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 11520,
+        "target": 4800,
+        "due_at": "2026-11-30T11:00Z",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0039": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 921,
+        "target": 240,
+        "due_at": "2026-08-04T12:39Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 545,
+        "due_at": "2026-08-07T08:51Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 2271,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0040": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 572,
+        "target": 30,
+        "due_at": "2026-03-14T12:26Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 248,
+        "due_at": "2026-03-17T13:22Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 4504,
+        "target": 240,
+        "due_at": "2026-03-14T15:56Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0041": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 8,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 49,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0042": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0043": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 510,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1020,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0044": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 10,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 240,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 1440,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0045": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 238,
+        "target": 30,
+        "due_at": "2026-09-03T16:30Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 631,
+        "target": 240,
+        "due_at": "2026-09-03T20:00Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0046": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 388,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0047": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 240,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 510,
+        "due_at": "",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 2284,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0048": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 22,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 563,
+        "due_at": "2026-11-29T02:37Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 1238,
+        "target": 240,
+        "due_at": "2026-11-29T05:37Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0049": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0050": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 480,
+        "due_at": "2026-11-12T11:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 692,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0051": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 480,
+        "target": 30,
+        "due_at": "2026-07-29T12:30Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 1273,
+        "target": 480,
+        "due_at": "2026-07-29T21:00Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0052": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 10,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0053": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 3,
+        "target": 240,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 510,
+        "due_at": "2026-09-10T15:00Z",
+        "cycles": 3
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 3031,
+        "target": 2400,
+        "due_at": "2026-09-18T08:59Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0054": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 960,
+        "target": 240,
+        "due_at": "2026-09-16T16:00Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "2026-09-23T21:00Z",
+        "cycles": 2
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 2949,
+        "target": 2400,
+        "due_at": "2026-09-23T21:00Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0055": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "met",
+        "elapsed": 480,
+        "due_at": "",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 480,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0056": {
+      "first_response": {
+        "status": "running",
+        "elapsed": 69,
+        "target": 240,
+        "due_at": "",
+        "open": true,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "running",
+        "elapsed": 69,
+        "target": 2400,
+        "due_at": "",
+        "open": true,
+        "cycles": 0
+      }
+    },
+    "T-0057": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 60,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 529,
+        "due_at": "2026-10-30T09:41Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 769,
+        "target": 960,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0058": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 8,
+        "target": 30,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "breached",
+        "elapsed": 1130,
+        "due_at": "2026-02-07T23:13Z",
+        "cycles": 1
+      },
+      "resolution": {
+        "status": "breached",
+        "elapsed": 3104,
+        "target": 240,
+        "due_at": "2026-02-07T22:27Z",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0059": {
+      "first_response": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 480,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 0,
+        "target": 4800,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    },
+    "T-0060": {
+      "first_response": {
+        "status": "breached",
+        "elapsed": 440,
+        "target": 240,
+        "due_at": "2026-02-19T18:40Z",
+        "open": false,
+        "cycles": 0
+      },
+      "next_response": {
+        "status": "n/a",
+        "elapsed": 0,
+        "due_at": "",
+        "cycles": 0
+      },
+      "resolution": {
+        "status": "met",
+        "elapsed": 894,
+        "target": 2400,
+        "due_at": "",
+        "open": false,
+        "cycles": 0
+      }
+    }
+  }
+}

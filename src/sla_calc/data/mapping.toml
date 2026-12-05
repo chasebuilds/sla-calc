@@ -1,0 +1,39 @@
+# Column mapping for sla-calc.  Every section is optional: columns are auto-detected
+# by common names, and anything listed here wins over detection.
+
+[input]
+shape = "auto"          # auto | flat | nested | audit
+timezone = "UTC"        # zone for timestamps that carry no offset
+# datetime_format = "%m/%d/%Y %H:%M"   # strptime format, when not ISO 8601
+
+[tickets]
+# id = "Ticket #"
+# created = "Opened"
+# priority = "Urgency"
+# tier = "Plan"
+# assignee = "Owner"
+# team = "Queue"
+
+[events]
+# ticket_id = "Ticket #"
+# at = "When"
+# kind = "Action"
+# value = "New value"
+# author = "By"
+# role = "Author type"
+# public = "Visibility"
+# auto = "Automated"
+
+[status_values]
+# "Waiting on customer" = "pending_customer"
+# "Resolved" = "solved"
+
+[priority_values]
+# "Urgent" = "P1"
+# "High" = "P2"
+
+[role_values]
+# "Requester" = "customer"
+
+[kind_values]
+# "Public comment" = "reply"
