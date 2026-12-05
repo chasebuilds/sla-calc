@@ -260,6 +260,10 @@ Tests write only to pytest's `tmp_path`. CI runs ruff and pytest on Ubuntu and W
 
 Layout: `src/sla_calc/` holds `calendar.py` (business calendars), `policy.py`, `engine.py` (interval engine and explain trace), `simulator.py` (brute force), `loaders.py` (shapes and mapping), `reports.py`, `export.py`, `dashboard.py`, `generate.py`, `evaluate.py` and `cli.py`. Bundled example configs are in `src/sla_calc/data/`; `examples/` holds a small generated dataset with its ground truth.
 
+## Related projects
+
+- [erlang-staff](https://github.com/chasebuilds/erlang-staff): contact-center staffing with Erlang C and Erlang A
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
