@@ -263,6 +263,7 @@ Layout: `src/sla_calc/` holds `calendar.py` (business calendars), `policy.py`, `
 ## Related projects
 
 - [erlang-staff](https://github.com/chasebuilds/erlang-staff): contact-center staffing with Erlang C and Erlang A
+- [cron-drift](https://github.com/chasebuilds/cron-drift): scheduled job health from definitions plus run logs
 
 ## License
 
